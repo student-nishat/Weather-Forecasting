@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7Timer! Weather App</title>
+    <link rel="stylesheet" href="master.css">
+</head>
+<body>
+
+    <h1 style="color:yellowgreen;">🌍 EurOrbit </h1>
+     <h3>European Weather Forecast</h3>
+    <label for="city">Choose a city:</label>
+    <select id="city">
+        <option value="57.7089,11.9746">Gothenburg</option>
+        <option value="51.5074,-0.1278">London</option>
+        <option value="52.5200,13.4050">Berlin</option>
+    </select>
+
+    <button onclick="getWeather()">Get Weather</button>
+
+    <div id="weather-result"></div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <script src="script.js"></script>
+</body> 
+</html>

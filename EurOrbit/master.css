@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #0d47a1;
+    color: white;
+    
+    /*  background: url("https://upload.wikimedia.org/wikipedia/commons/2/2c/Rotating_earth_%28large%29.gif") no-repeat center center fixed;
+        background-size: cover;*/
+
+    
+}
+
+h1 {
+    margin-top: 20px;
+}
+
+select, button {
+    margin: 10px;
+    padding: 10px;
+}
+
+#weather-result {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #1565c0;
+    border-radius: 5px;
+    display: inline-block;
+}
